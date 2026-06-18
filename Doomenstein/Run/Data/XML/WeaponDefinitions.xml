@@ -1,0 +1,47 @@
+<Definitions>
+  <!-- Pistol -->
+  <WeaponDefinition name="Pistol" refireTime="0.32" rayCount="1" rayCone="0.0" rayRange="40.0" trauma ="0.3" rayDamage="12.0-17.0" rayImpulse="4.0" ammoPerMag="12" reloadTime="0.5" stunPerShot="6" perfectModifier="1.8">
+    <HUD shader="Default" baseTexture="Data/Images/Hud_Base.png" weaponTexture="Data/Images/Weapon_Pistol.png" reticleTexture="Data/Images/NewCrosshair.png" reticleSize="32,32" spriteSize="256,256" spritePivot="0.5,0.0">
+      <Animation name="Idle" shader="Default" spriteSheet="Data/Images/Weapon_Pistol.png" cellCount="5,1" secondsPerFrame="0.1" startFrame="0" endFrame="0"/>
+      <Animation name="Attack" shader="Default" spriteSheet="Data/Images/Weapon_Pistol.png" cellCount="5,1" secondsPerFrame="0.1" startFrame="1" endFrame="3" />
+	  <Animation name="WaitingForKill" shader="Default" spriteSheet="Data/Images/PullApart.png" cellCount="3,1" secondsPerFrame="1.0" startFrame="0" endFrame="0"/>
+	  <Animation name="GloryKill" shader="Default" spriteSheet="Data/Images/PullApart.png" cellCount="3,1" secondsPerFrame="0.25" startFrame="0" endFrame="2"/>
+    </HUD>
+    <Sounds>
+      <Sound sound="Fire" name="Data/Audio/PistolShot.mp3"/>
+	  <Sound sound="FireLow" name="Data/Audio/PistolShotLow.mp3"/>
+    </Sounds>
+  </WeaponDefinition>
+  <!-- Shotgun -->
+  <WeaponDefinition name="Shotgun" refireTime="1.0" projectileCount="5" projectileImpulse ="6.0" trauma="0.5" projectileRange ="10.0" projectileDamage="8.0-13.0" projectileCone=".1" projectileSpeed="4.0" ammoPerMag="6" reloadTime=".75" stunPerShot="5" perfectModifier="1.5">
+    <HUD shader="Default" baseTexture="Data/Images/Hud_Base.png" weaponTexture="Data/Images/WeaponShotgun.png" reticleTexture="Data/Images/NewCrosshair.png" reticleSize="32,32" spriteSize="256,256" spritePivot="0.5,0.0">
+      <Animation name="Idle" shader="Default" spriteSheet="Data/Images/WeaponShotgun.png" cellCount="5,1" secondsPerFrame="0.125" startFrame="0" endFrame="0" />
+      <Animation name="Attack" shader="Default" spriteSheet="Data/Images/WeaponShotgun.png" cellCount="5,1" secondsPerFrame="0.125" startFrame="1" endFrame="4" />
+	  <Animation name="WaitingForKill" shader="Default" spriteSheet="Data/Images/PullApart.png" cellCount="3,1" secondsPerFrame="1.0" startFrame="0" endFrame="0"/>
+	  <Animation name="GloryKill" shader="Default" spriteSheet="Data/Images/PullApart.png" cellCount="3,1" secondsPerFrame="0.125" startFrame="0" endFrame="2"/>
+    </HUD>
+    <Sounds>
+      <Sound sound="Fire" name="Data/Audio/ShotgunShot.mp3"/>
+	  <Sound sound="FireHigh" name="Data/Audio/ShotgunShotHigh.mp3"/>
+    </Sounds>
+  </WeaponDefinition>
+  <!-- Demon Melee -->
+  <WeaponDefinition name="DemonMelee" refireTime="2.0" meleeCount="1" meleeArc="180.0" meleeRange="0.75" meleeDamage="2.0-4.0" meleeImpulse="2.0" stunPerShot="0" perfectModifier="1.0">
+    <Sounds>
+      <Sound sound="Fire" name="Data/Audio/DemonAttack.wav"/>
+    </Sounds>
+  </WeaponDefinition>
+  <WeaponDefinition name="RageMelee" refireTime="0.2" rayCount="1" rayCone="180.0" rayRange="1.25"  trauma="0.75" rayDamage="20.0-25.0" rayImpulse="28.0" angle="120.0" radius="1.25" stunPerShot="20" perfectModifier="1.8">
+  	<HUD shader="Default" baseTexture="Data/Images/Hud_Base.png" weaponTexture="Data/Images/IdleFists.png" reticleTexture="Data/Images/NewCrosshair.png" reticleSize="32,32" spriteSize="256,256" spritePivot="0.5,0.0">
+  		<Animation name="Idle" shader="Default" spriteSheet="Data/Images/IdleFists.png" cellCount="1,1" secondsPerFrame="0.1" startFrame="0" endFrame="0"/>
+  		<Animation name="AttackLeft" shader="Default" spriteSheet="Data/Images/PunchAnimLeft.png" cellCount="3,1" secondsPerFrame="0.1" startFrame="1" endFrame="3" />
+		<Animation name="AttackRight" shader="Default" spriteSheet="Data/Images/PunchAnimRight.png" cellCount="3,1" secondsPerFrame="0.1" startFrame="1" endFrame="3" />
+  		<Animation name="WaitingForKill" shader="Default" spriteSheet="Data/Images/PullApart.png" cellCount="3,1" secondsPerFrame="1.0" startFrame="0" endFrame="0"/>
+  		<Animation name="GloryKill" shader="Default" spriteSheet="Data/Images/PullApart.png" cellCount="3,1" secondsPerFrame="0.25" startFrame="0" endFrame="2"/>
+  	</HUD>
+  	<Sounds>
+  		<Sound sound="Fire" name="Data/Audio/PunchSoundHigh2.mp3"/>
+  		<Sound sound="FireLow" name="Data/Audio/PunchSoundLow2.mp3"/>
+  	</Sounds>
+  </WeaponDefinition>
+</Definitions>

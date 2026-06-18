@@ -1,0 +1,55 @@
+<Definitions>
+  <MapDefinition name="TestMap" image="Data/Maps/TestMap.png" shader="Data/Shaders/Diffuse" spriteSheetTexture="Data/Images/Terrain_8x8.png" spriteSheetCellCount="8,8" height="2">
+    <SpawnInfos>
+      <SpawnInfo actor="SpawnPoint" position="25.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" position="26.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" position="27.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" position="28.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" position="29.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint"  position="30.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="Demon" position="1.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="Demon" position="4.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="Demon" position="7.5,15.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="Demon" position="26.5,10.5,0.0" orientation="270.0,0.0,0.0" />
+      <SpawnInfo actor="Demon" position="29.5,10.5,0.0" orientation="270.0,0.0,0.0" />
+    </SpawnInfos>
+	<MusicData introMusic="Data/Audio/Music/Hellsinger2Intro.mp3" loopPortion="Data/Audio/Music/Hellsinger2Loop.mp3" musicBPM="110.0" musicOffset="0.05"/>
+  </MapDefinition>
+  <MapDefinition name="MPMap" image="Data/Maps/MPMap.png" shader="Data/Shaders/Diffuse" spriteSheetTexture="Data/Images/Terrain_8x8.png" spriteSheetCellCount="8,8" height="2">
+    <SpawnInfos>
+      <SpawnInfo actor="Demon" faction="Demon" position="15.0,7.0,0.0" />
+      <SpawnInfo actor="Demon" faction="Demon" position="20.0,15.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" faction="Marine" position="1.5,1.5,0.0" orientation="0.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" faction="Marine" position="1.5,30.5f,0.0" orientation="315.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" faction="Marine" position="30.5,30.5,0.0" orientation="225.0,0.0,0.0" />
+      <SpawnInfo actor="SpawnPoint" faction="Marine" position="30.5,1.5,0.0" orientation="135.0,0.0,0.0" />
+    </SpawnInfos>
+  </MapDefinition>
+  <MapDefinition name="TestCustom" image="Data/Maps/TestCustom.png" shader="Data/Shaders/Diffuse" spriteSheetTexture="Data/Images/Terrain_8x8.png" spriteSheetCellCount="8,8" height="12">
+		<SpawnInfos>
+			<SpawnInfo actor="SpawnPoint" faction="Marine" position="15.0,15.0,0.0" orientation="0.0,0.0,0.0" />
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="15.0, 2.0, 0.0" orientation="45.0,0.0,0.0"/>
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="2.0,15.0f,0.0" orientation="315.0,0.0,0.0" />
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="30.0,15.0,0.0" orientation="225.0,0.0,0.0" />
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="15.0,30.0,0.0" orientation="135.0,0.0,0.0" />
+		</SpawnInfos>
+	  <MusicData introMusic="Data/Audio/Music/Stygia.mp3" loopPortion="Data/Audio/Music/Stygia.mp3" musicBPM="103.0" musicOffset="-0.05"/>
+  </MapDefinition>
+  <MapDefinition name="EndlessMap" image="Data/Maps/EndlessMap.png" shader="Data/Shaders/Diffuse" spriteSheetTexture="Data/Images/Terrain_8x8.png" spriteSheetCellCount="8,8" height="8">
+		<SpawnInfos>
+			<SpawnInfo actor="SpawnPoint" faction="Marine" position="18.0,18.0,0.0" orientation="0.0,0.0,0.0" />
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="2.0, 18.0, 0.0" orientation="45.0,0.0,0.0"/>
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="18.0,2.0f,0.0" orientation="315.0,0.0,0.0" />
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="34.0,18.0,0.0" orientation="225.0,0.0,0.0" />
+			<SpawnInfo actor="SpawnPoint" faction="Demon" position="18.0,34.0,0.0" orientation="135.0,0.0,0.0" />
+		</SpawnInfos>
+		<MusicData introMusic="Data/Audio/Music/Hellsinger2Intro.mp3" loopPortion="Data/Audio/Music/Hellsinger2Loop.mp3" musicBPM="110.0" musicOffset="0.05"/>
+  </MapDefinition>
+  <MapDefinition name="SecretMap" image="Data/Maps/SecretMap.png" shader="Data/Shaders/Diffuse" spriteSheetTexture="Data/Images/Terrain_8x8.png" spriteSheetCellCount="8,8" height="8">
+		<SpawnInfos>
+			<SpawnInfo actor="SpawnPoint" faction="Marine" position="18.0,3.0,0.0" orientation="90.0,0.0,0.0" />
+		</SpawnInfos>
+		<MusicData introMusic="Data/Audio/Music/EcholokatorsLoop.mp3" loopPortion="Data/Audio/Music/EcholokatorsLoop.mp3" musicBPM="152.0" musicOffset="-0.05"/>
+  </MapDefinition>
+</Definitions>
+

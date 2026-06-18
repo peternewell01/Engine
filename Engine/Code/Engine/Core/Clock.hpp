@@ -1,0 +1,56 @@
+#pragma once
+#include <vector>
+
+
+class Clock
+{
+public:
+	Clock();
+	explicit Clock(Clock& parent);
+	~Clock();
+	Clock(Clock const& copy) = delete;
+
+
+	void Reset();
+	bool IsPaused() const;
+	void Pause();
+	void Unpause();
+	void TogglePause();
+
+	void StepSingleFrame();
+	void SetTimeScale(double timeScale);
+	void SetDeltaSecondsCap(double cap);
+	void SetMinDeltaSeconds(double minDelta);
+	double GetTimeScale() const;
+
+	double GetDeltaSeconds() const;
+	double GetTotalSeconds() const;
+	double GetFrameRate() const;
+	int GetFrameCount() const;
+
+public:
+	static Clock& GetSystemClock();
+	static void TickSystemClock();
+
+protected:
+	void Tick();
+	void Advance(double deltaSeconds);
+	void AddChild(Clock* childClock);
+	void RemoveChild(Clock* childClock);
+
+protected:
+	Clock* m_parent = nullptr;
+
+	std::vector<Clock*> m_children;
+
+	double m_lastUpdatedTimeInSeconds = 0.0;
+	double m_totalSeconds = 0.0;
+	double m_deltaSeconds = 0.0;
+	int m_frameCount = 0;
+
+	double m_timeScale = 1.0;
+	bool m_isPaused = false;
+	bool m_stepSingleFrame = false;
+	double m_maxDeltaSeconds = 0.1;
+	double m_minDeltaSeconds = 0.0;
+};

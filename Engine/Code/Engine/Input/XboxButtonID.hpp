@@ -1,0 +1,20 @@
+#pragma once
+
+enum class XboxButtonID
+{
+	A,
+	B,
+	X,
+	Y,
+	LEFT_BUMPER,
+	RIGHT_BUMPER,
+	START,
+	SELECT,
+	RIGHT_STICK_DOWN,
+	LEFT_STICK_DOWN,
+	DPAD_UP,
+	DPAD_LEFT,
+	DPAD_RIGHT,
+	DPAD_DOWN,
+	NUM,
+};

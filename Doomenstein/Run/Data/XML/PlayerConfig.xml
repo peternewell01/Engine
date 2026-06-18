@@ -1,0 +1,12 @@
+<PlayerConfig
+	rageThreshold="150.0"
+	rageDecayPerSecond="22.5"
+	rageMoveSpeed="7.0"
+	rageFov="85.0"
+	gloryKillRageBonus="30.0"
+	rageBuildupSound="Data/Audio/RageBuildup.mp3"
+	rageScreamSound="Data/Audio/RageScream.mp3"
+/>
+	
+	
+	

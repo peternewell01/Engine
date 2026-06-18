@@ -1,0 +1,16 @@
+<GameConfig
+	defaultMap="TestCustom"
+  musicVolume="0.3"
+  mainMenuMusic="Data/Audio/Music/MainMenu_InTheDark.mp2"
+  gameMusic="Data/Audio/Music/Stygia.mp3"
+  gameLoopMusic="Data/Audio/Music/Hellsinger2Loop.mp3"
+  gameBPM="103.0"
+  beatEarlyThreshold=".75"
+  beatLateThreshold=".15"
+  buttonClickSound="Data/Audio/Click.mp3"
+	windowAspect="2.0"
+/>
+<!--
+	defaultMap="MPMap"
+ -->
+

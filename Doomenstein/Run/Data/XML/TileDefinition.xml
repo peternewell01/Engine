@@ -1,0 +1,18 @@
+<TileDefinitions>
+
+	<WALL isSolid="true" UVs="57">
+	</WALL>
+
+	<INNER_ARENA_WALL isSolid ="true" UVs="34">
+	</INNER_ARENA_WALL>
+	
+	<FLOOR isSolid="false" UVs="56">
+	</FLOOR>
+
+	<CEILING isSolid="false" UVs="50">
+	</CEILING>
+
+	<AIR isSolid ="false" UVs="">
+	</AIR>
+
+</TileDefinitions>
